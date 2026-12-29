@@ -1,0 +1,43 @@
+---
+whiskers:
+  version: "^2.10.0"
+  matrix:
+    - flavor
+  filename: "config-highlight.cfg"
+  hex_format: "#{{r}}{{g}}{{b}}{{z}}"
+---
+{%- for id, flavor in flavors -%}
+[Catppuccin {{ flavor.name }}]
+normal-foreground = {{ flavor.colors.text.hex }}
+normal-background = {{ flavor.colors.base.hex }}
+keyword-foreground = {{ flavor.colors.peach.hex }}
+keyword-background = {{ flavor.colors.base.hex }}
+builtin-foreground = {{ flavor.colors.mauve.hex }}
+builtin-background = {{ flavor.colors.base.hex }}
+comment-foreground = {{ flavor.colors.red.hex }}
+comment-background = {{ flavor.colors.base.hex }}
+string-foreground = {{ flavor.colors.green.hex }}
+string-background = {{ flavor.colors.base.hex }}
+definition-foreground = {{ flavor.colors.lavender.hex }}
+definition-background = {{ flavor.colors.base.hex }}
+hilite-foreground = {{ flavor.colors.text.hex }}
+hilite-background = {{ flavor.colors.surface2.hex }}
+break-foreground = {{ flavor.colors.base.hex }}
+break-background = {{ flavor.colors.yellow.hex }}
+hit-foreground = {{ flavor.colors.base.hex }}
+hit-background = {{ flavor.colors.text.hex }}
+error-foreground = {{ flavor.colors.base.hex }}
+error-background = {{ flavor.colors.red.hex }}
+context-foreground = {{ flavor.colors.base.hex }}
+context-background = {{ flavor.colors.lavender.hex }}
+linenumber-foreground = {{ flavor.colors.overlay0.hex }}
+linenumber-background = {{ flavor.colors.base.hex }}
+cursor-foreground = {{ flavor.colors.rosewater.hex }}
+stdout-foreground = {{ flavor.colors.blue.hex }}
+stdout-background = {{ flavor.colors.base.hex }}
+stderr-foreground = {{ flavor.colors.pink.hex }}
+stderr-background = {{ flavor.colors.base.hex }}
+console-foreground = {{ flavor.colors.pink.hex }}
+console-background = {{ flavor.colors.base.hex }}
+
+{% endfor %}
