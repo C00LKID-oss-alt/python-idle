@@ -43,7 +43,8 @@
 
 ## 💝 Thanks to
 
-- [C00LKID-oss-alt](https://github.com/C00LKID-oss-alt)
+- [C00LKID](https://github.com/C00LKID-oss-alt)
+- [Scarce Koi](https://github.com/scarcekoi)
 
 &nbsp;
 
