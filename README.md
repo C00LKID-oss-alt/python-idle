@@ -12,26 +12,26 @@
 </p>
 
 <p align="center">
-	<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/preview.webp" height="1000" width="500"/>
+	<img src="assets/preview.webp" height="1000" width="500"/>
 </p>
 
 ## Previews
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/latte.png" height="1000" width="500"/>
+<img src="assets/latte.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/frappe.png" height="1000" width="500"/>
+<img src="assets/frappe.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/macchiato.png" height="1000" width="500"/>
+<img src="assets/macchiato.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/mocha.png" height="1000" width="500"/>
+<img src="assets/mocha.png" height="1000" width="500"/>
 </details>
 
 ## Usage
